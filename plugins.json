@@ -1871,5 +1871,15 @@
 		"website": "https://github.com/BbIJABNPOBATEJb/Armor-Trim-Editor",
 		"repository": "https://github.com/BbIJABNPOBATEJb/Armor-Trim-Editor",
 		"bug_tracker": "https://github.com/BbIJABNPOBATEJb/Armor-Trim-Editor/issues"
+	},
+	"super_snap": {
+		"title": "Super Snap",
+		"author": "Henry Bastos da Silva",
+		"icon": "linear_scale",
+		"description": "Guided edge midpoint and face center snapping for objects, edges/faces, or pivot points.",
+		"tags": ["Tools", "Modeling", "Workflow"],
+		"version": "1.0.0",
+		"min_version": "5.0.0",
+		"variant": "both"
 	}
 }

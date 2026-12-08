@@ -245,6 +245,13 @@
         .multiplyScalar(0.5);
       pts.push({ pos: mid, type: 'edge' });
     } else if (ref.type === 'face') {
+      const edgeCount = ref.vertices.length === 2 ? 1 : ref.vertices.length;
+      for (let i = 0; i < edgeCount; i++) {
+        const a = ref.vertices[i];
+        const b = ref.vertices[(i + 1) % ref.vertices.length];
+        const mid = new THREE.Vector3().addVectors(a, b).multiplyScalar(0.5);
+        pts.push({ pos: mid, type: 'edge' });
+      }
       const center = new THREE.Vector3();
       ref.vertices.forEach(v => center.add(v));
       center.divideScalar(ref.vertices.length);
@@ -976,7 +983,9 @@
     author: 'Henry Bastos da Silva',
     icon: 'linear_scale',
     description: 'Guided edge midpoint and face center snapping for objects, edges/faces, or pivot points.',
-    version: '3.5.2',
+    tags: ['Tools', 'Modeling', 'Workflow'],
+    version: '1.0.0',
+    min_version: '5.0.0',
     variant: 'both',
     onload() {
       snapGroup = new THREE.Group();
